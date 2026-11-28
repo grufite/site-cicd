@@ -1,0 +1,17 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f5f7;
+  display: flex;
+  justify-content: center;
+  padding-top: 80px;
+}
+.card {
+  background: white;
+  padding: 32px 48px;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+h1 {
+  color: #4f46e5;
+}
